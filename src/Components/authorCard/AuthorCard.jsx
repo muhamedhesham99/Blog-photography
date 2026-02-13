@@ -2,15 +2,11 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 export default function AuthorCard({ author }) {
-
   return (
     <div className="col-lg-4  col-sm-6">
       <div className="category-card cardHover d-block text-decoration-none">
         <div className="icon-circle shadow-none position-relative">
-          <img
-            className="authorCard"
-            src={`${author.avatar}`}
-          />
+          <img className="authorCard" src={`${author.avatar}`} />
           <i
             className="fa-solid fa-circle-check fs-5"
             style={{

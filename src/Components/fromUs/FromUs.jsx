@@ -2,7 +2,7 @@ import React from "react";
 import Hero from "../hero/Hero";
 import CategoriesSection from "../categoriesSection/CategoriesSection";
 import HeadArticle_categoriesSection from "../headArticle_categoriesSection/HeadArticle_categoriesSection";
-import AuthorCard from "../authorCard/authorCard";
+import AuthorCard from "../authorCard/AuthorCard";
 import data from "../../../posts";
 import { Link } from "react-router-dom";
 export default function FromUs() {
